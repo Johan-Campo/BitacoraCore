@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Bitacora/Bitacora.csproj" />
+  <Project Path="Bitacora.AccesoDatos/Bitacora.AccesoDatos.csproj" />
+  <Project Path="Bitacora.Models/Bitacora.Models.csproj" />
+  <Project Path="Bitacora.Utilidades/Bitacora.Utilidades.csproj" />
+</Solution>

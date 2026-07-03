@@ -1,0 +1,26 @@
+## .NET
+bin/
+obj/
+*.user
+
+## Visual Studio
+.vs/
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## Logs
+*.log
+
+## OS
+Thumbs.db
+.DS_Store
+
+## Local secrets / environment (never commit real connection strings or secrets)
+appsettings.Development.json
+appsettings.Local.json
+*.pfx
+
+## Claude / tooling caches
+.atl/
